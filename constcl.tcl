@@ -2814,7 +2814,7 @@ oo::class create ::constcl::Port {
     set handle
   }
   method close {} {
-    close $handle
+    catch {close $handle}
     set handle [::EmptyList new]
     return
   }
